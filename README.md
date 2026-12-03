@@ -1,5 +1,3 @@
-Copy the text below directly:
-
 VPN Disconnected and Won't Reconnect
 Overview
 
@@ -45,6 +43,6 @@ End-User Communication
 Service Desk Documentation
 Outcome
 
-✅ VPN connection restored
- ✅ Access to internal resources restored
- ✅ High-priority incident resolved successfully
+VPN connection restored
+Access to internal resources restored
+High-priority incident resolved successfully
