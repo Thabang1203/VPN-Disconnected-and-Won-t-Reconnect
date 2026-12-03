@@ -1,4 +1,5 @@
 VPN Disconnected and Won't Reconnect
+
 Overview
 
 Resolved a high-priority VPN connectivity incident in the ServiceDesk Simulator. A remote employee was unable to access internal company resources after the VPN disconnected and failed to reconnect.
